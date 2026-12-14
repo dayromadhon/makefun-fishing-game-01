@@ -1,0 +1,31 @@
+/* Bagan Senja page shell: deep-sea backdrop, centred stage, quiet hint line. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07131f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #173a52 0%, rgba(23,58,82,0) 60%),
+    linear-gradient(180deg, #0a1d2e 0%, #07131f 70%);
+}
+#wrap { width: min(1280px, 100vw); padding: 10px; }
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,214,150,.18);
+  background: #0d2a3f;
+  cursor: crosshair;
+}
+#hint {
+  margin: 10px 4px 2px;
+  color: #9fc3d8;
+  font-size: 14px;
+  letter-spacing: .02em;
+  text-align: center;
+}
+#hint b { color: #ffd696; font-weight: 600; }
