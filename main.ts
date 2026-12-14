@@ -1,3 +1,8 @@
+// BAGAN SENJA — The Stilt-Light Fishery, entered for make.fun's best fishing game bounty.
+// A bagan is the bamboo stilt platform Indonesian fishers light at dusk; this game fishes
+// from one through four watches of the day, sixteen species, four spots, village orders
+// and a warung shop. The entry program below hands the static game/ folder, its four
+// screenshots and the judge's dossier to the grader, exactly as the kit requires.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
